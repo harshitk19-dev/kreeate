@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kreeate Global - Complete Recruitment Solutions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #5B4B9D;
+            --primary-light: #7B6BB7;
+            --secondary: #1DD1A1;
+            --accent: #FFA502;
+            --dark: #0F1419;
+            --light: #F8FAFB;
+            --text-primary: #1A1A2E;
+            --text-secondary: #6B7280;
+            --border: #E5E7EB;
+            --shadow: 0 20px 60px rgba(0,0,0,0.08);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #F8FAFB 0%, #EFF0F5 100%);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            cursor: pointer;
+        }
+
+        .logo-kreeate {
+            color: var(--dark);
+        }
+
+        .logo-global {
+            color: var(--primary);
+            margin-left: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            position: relative;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, rgba(91, 75, 157, 0.03) 0%, rgba(29, 209, 161, 0.03) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(91, 75, 157, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(29, 209, 161, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-30px); }
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-header {
+            max-width: 800px;
+            margin-bottom: 3rem;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 50%, var(--dark) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.9rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            box-shadow: 0 10px 30px rgba(91, 75, 157, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(91, 75, 157, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-light {
+            background: white;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .btn-light:hover {
+            background: #F0F0F0;
+        }
+
+        /* Stats Grid */
+        .stats-section {
+            max-width: 1400px;
+            margin: -3rem auto 4rem;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .stat-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+        }
+
+        .stat-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, rgba(91, 75, 157, 0.1), rgba(29, 209, 161, 0.1));
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            line-height: 1;
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* Section Headers */
+        .section-header {
+            max-width: 1400px;
+            margin: 0 auto 4rem;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 6rem 2rem;
+            background: white;
+        }
+
+        .services-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, #F8FAFB 0%, #EFF0F5 100%);
+            padding: 2.5rem;
+            border-radius: 12px;
+            transition: var(--transition);
+            border: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(91, 75, 157, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .service-card:nth-child(2)::before {
+            background: radial-gradient(circle, rgba(29, 209, 161, 0.1) 0%, transparent 70%);
+        }
+
+        .service-card:nth-child(3)::before {
+            background: radial-gradient(circle, rgba(255, 165, 2, 0.1) 0%, transparent 70%);
+        }
+
+        .service-card:hover {
+            transform: translateY(-12px);
+            background: white;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            opacity: 0.15;
+            margin-bottom: 1rem;
+        }
+
+        .service-icon-large {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+        }
+
+        .service-card:nth-child(2) .service-icon-large {
+            background: linear-gradient(135deg, var(--secondary), #00C896);
+        }
+
+        .service-card:nth-child(3) .service-icon-large {
+            background: linear-gradient(135deg, var(--accent), #FFB700);
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: var(--text-primary);
+        }
+
+        .service-description {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            position: relative;
+            z-index: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn-small {
+            padding: 0.6rem 1.2rem;
+            font-size: 0.9rem;
+            border-radius: 6px;
+        }
+
+        /* Expertise Section */
+        .expertise {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, rgba(91, 75, 157, 0.02) 0%, rgba(29, 209, 161, 0.02) 100%);
+        }
+
+        .expertise-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .expertise-badge {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .expertise-badge::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(91, 75, 157, 0.1), transparent);
+            transition: var(--transition);
+        }
+
+        .expertise-badge:hover::before {
+            left: 100%;
+        }
+
+        .expertise-badge:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(91, 75, 157, 0.15);
+        }
+
+        .expertise-icon {
+            font-size: 2rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .expertise-name {
+            font-weight: 600;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+
+        /* Clients Section with Logos */
+        .clients {
+            padding: 6rem 2rem;
+            background: white;
+        }
+
+        .clients-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .clients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            justify-items: center;
+        }
+
+        .client-logo {
+            height: 100px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #F8FAFB 0%, #EFF0F5 100%);
+            border-radius: 12px;
+            transition: var(--transition);
+            border: 2px solid var(--border);
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .client-logo::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: var(--transition);
+        }
+
+        .client-logo:hover::before {
+            left: 100%;
+        }
+
+        .client-logo:hover {
+            background: white;
+            border-color: var(--primary);
+            box-shadow: 0 15px 40px rgba(91, 75, 157, 0.2);
+            transform: translateY(-6px);
+        }
+
+        /* Logo SVG Styles */
+        .logo-svg {
+            width: 80%;
+            height: 80%;
+            object-fit: contain;
+        }
+
+        /* Why Choose Section */
+        .why-choose {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, rgba(91, 75, 157, 0.03) 0%, rgba(29, 209, 161, 0.03) 100%);
+        }
+
+        .why-choose-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .why-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        .why-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+            border-color: var(--primary);
+        }
+
+        .why-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            font-weight: 700;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .why-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: var(--text-primary);
+        }
+
+        .why-text {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Process Section */
+        .process {
+            padding: 6rem 2rem;
+            background: white;
+        }
+
+        .process-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .process-timeline {
+            display: grid;
+            gap: 3rem;
+        }
+
+        .process-step {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .process-step:nth-child(odd) {
+            grid-template-columns: 1fr 120px;
+        }
+
+        .process-step:nth-child(odd) .step-content {
+            order: -1;
+        }
+
+        .step-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            color: white;
+            font-size: 2rem;
+            font-weight: 800;
+            box-shadow: 0 10px 30px rgba(91, 75, 157, 0.3);
+        }
+
+        .step-content {
+            background: linear-gradient(135deg, #F8FAFB 0%, #EFF0F5 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .step-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: var(--text-primary);
+        }
+
+        .step-description {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* CTA Section */
+        .cta {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 50%, var(--secondary) 100%);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .cta-text {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            opacity: 0.95;
+        }
+
+        .cta-email {
+            font-size: 1.2rem;
+            margin: 1.5rem 0;
+            font-weight: 600;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(4px);
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 16px;
+            max-width: 800px;
+            width: 90%;
+            max-height: 85vh;
+            overflow-y: auto;
+            animation: slideUp 0.3s ease-out;
+            position: relative;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            padding: 2rem;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-secondary);
+            transition: var(--transition);
+        }
+
+        .close-btn:hover {
+            color: var(--primary);
+        }
+
+        .modal-body {
+            padding: 2rem;
+        }
+
+        /* Page Sections (Hidden by default) */
+        .page-section {
+            display: none;
+        }
+
+        .page-section.active {
+            display: block;
+            animation: slideUp 0.4s ease-out;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: #BFBFBF;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 1rem;
+            cursor: pointer;
+        }
+
+        .footer-text {
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-email {
+            color: var(--primary);
+            font-weight: 600;
+            margin: 1rem 0;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #BFBFBF;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            font-size: 0.9rem;
+            color: #6B7280;
+        }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: var(--transition);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            .cta-title {
+                font-size: 1.8rem;
+            }
+
+            .process-step {
+                grid-template-columns: 1fr !important;
+            }
+
+            .process-step .step-number {
+                order: 2;
+            }
+
+            .process-step .step-content {
+                order: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="showSection('home')">
+                <span class="logo-kreeate">Kreeate</span><span class="logo-global">Global</span>
+            </div>
+            <ul class="nav-links">
+                <li><a onclick="showSection('services')">Services</a></li>
+                <li><a onclick="showSection('clients')">Clients</a></li>
+                <li><a onclick="showSection('process')">Process</a></li>
+                <li><a onclick="showSection('contact')">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page-section active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-header">
+                    <h1 class="hero-title">Transform Your Hiring with Excellence</h1>
+                    <p class="hero-subtitle">Strategic recruitment solutions connecting top talent with ambitious organizations. We don't just fill positions—we build your perfect team.</p>
+                </div>
+                <div class="cta-group">
+                    <button class="btn btn-primary" onclick="showSection('contact')">Schedule Consultation</button>
+                    <button class="btn btn-secondary" onclick="showSection('services')">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-value">94%</div>
+                    <div class="stat-label">Conversion Success Rate</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-value">45%</div>
+                    <div class="stat-label">Faster Time-to-Hire</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-value">35%</div>
+                    <div class="stat-label">Lower Cost-per-Hire</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Section -->
+        <section class="why-choose">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Kreeate Global?</h2>
+                <p class="section-subtitle">Proven expertise, proven results, proven partnerships</p>
+            </div>
+            <div class="why-choose-container">
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <div class="why-number">1</div>
+                        <h3 class="why-title">Domain Experts</h3>
+                        <p class="why-text">Deep industry knowledge and networks for top talent across critical sectors. Our team understands market nuances like no other.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-number">2</div>
+                        <h3 class="why-title">Well-Networked</h3>
+                        <p class="why-text">PAN-India reach with an extensive database covering 140+ locations. Unparalleled access to passive talent pools.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-number">3</div>
+                        <h3 class="why-title">Structured Approach</h3>
+                        <p class="why-text">Data-driven process for precise, targeted hiring. Every placement is backed by analytics and strategic insights.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-number">4</div>
+                        <h3 class="why-title">Result Orientation</h3>
+                        <p class="why-text">Faster, high-quality hires with exceptional conversion rates and reduced time-to-fill. Outcomes that matter to your business.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-number">5</div>
+                        <h3 class="why-title">Consistent Excellence</h3>
+                        <p class="why-text">Consistently delivers best-in-class results across all metrics. Reliability you can depend on for every hire.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <div class="why-number">6</div>
+                        <h3 class="why-title">Preferred Partner</h3>
+                        <p class="why-text">Trusted by India's leading companies. Your strategic talent partner for sustainable organizational growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- SERVICES PAGE -->
+    <div id="services" class="page-section">
+        <section class="services">
+            <div class="section-header">
+                <h2 class="section-title">Our Comprehensive Services</h2>
+                <p class="section-subtitle">Tailored recruitment solutions for every organizational need</p>
+            </div>
+            <div class="services-container">
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="service-number">01</div>
+                        <div class="service-icon-large">👔</div>
+                        <h3 class="service-title">Leadership Hiring</h3>
+                        <p class="service-description">Specialized leadership hiring in select domains where we have deep networks and industry insight to source visionary executives prepared to drive organizational transformation.</p>
+                        <button class="btn btn-primary btn-small" onclick="openModal('leadership')">Learn More</button>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-number">02</div>
+                        <div class="service-icon-large">📈</div>
+                        <h3 class="service-title">Mid to Senior Level Hiring</h3>
+                        <p class="service-description">Focused on sourcing high-potential middle management talent ready to grow into executive roles and drive organizational success with proven track records.</p>
+                        <button class="btn btn-primary btn-small" onclick="openModal('midsenior')">Learn More</button>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-number">03</div>
+                        <div class="service-icon-large">🚀</div>
+                        <h3 class="service-title">Volume Hiring</h3>
+                        <p class="service-description">Expertise in time-bound, large-scale hiring to build entire business verticals quickly and efficiently without compromising quality or cultural fit.</p>
+                        <button class="btn btn-primary btn-small" onclick="openModal('volume')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section class="expertise">
+            <div class="section-header">
+                <h2 class="section-title">Domain Expertise</h2>
+                <p class="section-subtitle">Deep industry knowledge across key sectors</p>
+            </div>
+            <div class="expertise-container">
+                <div class="expertise-grid">
+                    <div class="expertise-badge reveal">
+                        <div class="expertise-icon">💻</div>
+                        <div class="expertise-name">IT Products & Software</div>
+                    </div>
+                    <div class="expertise-badge reveal">
+                        <div class="expertise-icon">🎯</div>
+                        <div class="expertise-name">Digital Marketing & Ad-Tech</div>
+                    </div>
+                    <div class="expertise-badge reveal">
+                        <div class="expertise-icon">🔧</div>
+                        <div class="expertise-name">IT Services & Consulting</div>
+                    </div>
+                    <div class="expertise-badge reveal">
+                        <div class="expertise-icon">💳</div>
+                        <div class="expertise-name">FinTech & Payments</div>
+                    </div>
+                    <div class="expertise-badge reveal">
+                        <div class="expertise-icon">📞</div>
+                        <div class="expertise-name">ITES & BPO/KPO</div>
+                    </div>
+                    <div class="expertise-badge reveal">
+                        <div class="expertise-icon">☁️</div>
+                        <div class="expertise-name">SaaS & Cloud Tech</div>
+                    </div>
+                    <div class="expertise-badge reveal">
+                        <div class="expertise-icon">🛒</div>
+                        <div class="expertise-name">E-commerce & Retail</div>
+                    </div>
+                    <div class="expertise-badge reveal">
+                        <div class="expertise-icon">🎓</div>
+                        <div class="expertise-name">EdTech & Online Learning</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CLIENTS PAGE -->
+    <div id="clients" class="page-section">
+        <section class="clients">
+            <div class="section-header">
+                <h2 class="section-title">Trusted by Industry Leaders</h2>
+                <p class="section-subtitle">Our partnerships span across India's most dynamic and innovative organizations</p>
+            </div>
+            <div class="clients-container">
+                <div class="clients-grid">
+                    <div class="client-logo reveal">Grofers</div>
+                    <div class="client-logo reveal">DE Shaw & Co</div>
+                    <div class="client-logo reveal">Porter</div>
+                    <div class="client-logo reveal">Cure.fit</div>
+                    <div class="client-logo reveal">Hotstar</div>
+                    <div class="client-logo reveal">OLX</div>
+                    <div class="client-logo reveal">Hike Messenger</div>
+                    <div class="client-logo reveal">Kivi Capital</div>
+                    <div class="client-logo reveal">Locus</div>
+                    <div class="client-logo reveal">Bidgely</div>
+                    <div class="client-logo reveal">Gojek</div>
+                    <div class="client-logo reveal">Tower Research Capital</div>
+                    <div class="client-logo reveal">Dream11</div>
+                    <div class="client-logo reveal">Quadeye</div>
+                    <div class="client-logo reveal">Amazon</div>
+                    <div class="client-logo reveal">UrbanClap</div>
+                    <div class="client-logo reveal">Rupeek</div>
+                    <div class="client-logo reveal">mfine</div>
+                    <div class="client-logo reveal">Zendrive</div>
+                    <div class="client-logo reveal">Uber</div>
+                    <div class="client-logo reveal">Graviton Research Capital</div>
+                    <div class="client-logo reveal">Meesho</div>
+                    <div class="client-logo reveal">Ixigo</div>
+                    <div class="client-logo reveal">InnoVaccer</div>
+                    <div class="client-logo reveal">Zupee Gold</div>
+                    <div class="client-logo reveal">PharmEasy</div>
+                    <div class="client-logo reveal">RentoMojo</div>
+                    <div class="client-logo reveal">MPL</div>
+                    <div class="client-logo reveal">Dunhumby</div>
+                    <div class="client-logo reveal">Lets Transport</div>
+                    <div class="client-logo reveal">Khata Book</div>
+                    <div class="client-logo reveal">Indihood</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- PROCESS PAGE -->
+    <div id="process" class="page-section">
+        <section class="process">
+            <div class="section-header">
+                <h2 class="section-title">Our Recruitment Process</h2>
+                <p class="section-subtitle">A structured, data-driven approach to finding your perfect talent</p>
+            </div>
+            <div class="process-container">
+                <div class="process-timeline">
+                    <div class="process-step reveal">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Discovery & Analysis</h3>
+                            <p class="step-description">We begin by deeply understanding your organizational needs, culture, and growth objectives. Our team conducts comprehensive analysis of your requirements and market positioning.</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Talent Mapping</h3>
+                            <p class="step-description">Leveraging our extensive networks and database of 140+ locations, we identify potential candidates from both active and passive talent pools with precision targeting.</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Screening & Qualification</h3>
+                            <p class="step-description">Our expert team conducts rigorous screening, skill assessments, and cultural fit evaluation to ensure only top-quality candidates move forward in the process.</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Interview Coordination</h3>
+                            <p class="step-description">We manage the entire interview process, coordinating between your team and candidates, providing guidance and ensuring a smooth experience for all parties.</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-number">05</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Placement & Onboarding</h3>
+                            <p class="step-description">Once the right candidate is selected, we facilitate offer negotiations, documentation, and a smooth transition into your organization with ongoing support.</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-number">06</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Post-Placement Support</h3>
+                            <p class="step-description">Our relationship doesn't end at placement. We provide 90-day support to ensure successful integration and address any concerns that may arise during the initial phase.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact" class="page-section">
+        <section class="cta">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform Your Hiring?</h2>
+                <p class="cta-text">Join 200+ leading organizations that trust Kreeate Global to build exceptional teams and drive organizational success</p>
+                <div class="cta-email">📧 <strong>business@kreateglobal.com</strong></div>
+                <p class="cta-text" style="font-size: 1rem; margin-top: 1.5rem;">Schedule a consultation today and discover how we can revolutionize your recruitment strategy</p>
+                <button class="btn btn-light" onclick="alert('Connect with us at business@kreateglobal.com to schedule your consultation!')">Start Your Journey Today</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- MODALS -->
+    <!-- Service Modals -->
+    <div id="leadershipModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Leadership Hiring</h2>
+                <button class="close-btn" onclick="closeModal('leadership')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">Executive Search & Strategic Placement</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our leadership hiring service specializes in identifying and placing visionary executives who can drive transformational change within your organization.</p>
+                
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Key Features:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8; margin-bottom: 1rem;">
+                    <li>✓ Executive search across C-suite and senior leadership roles</li>
+                    <li>✓ Deep industry networks in select domains</li>
+                    <li>✓ Personalized candidate matching with cultural fit analysis</li>
+                    <li>✓ Comprehensive background and reference verification</li>
+                    <li>✓ Negotiation support and offer management</li>
+                </ul>
+
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Why Choose Us for Leadership Roles:</h4>
+                <p style="line-height: 1.8;">We understand that leadership placements are critical to organizational success. Our team has spent years building relationships with top executives and understanding the unique challenges of senior roles. We provide not just candidates, but strategic partners who will drive your organization forward.</p>
+                
+                <button class="btn btn-primary" style="margin-top: 1.5rem;" onclick="alert('Contact us at business@kreateglobal.com for leadership hiring inquiries')">Get in Touch</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="midseniorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Mid to Senior Level Hiring</h2>
+                <button class="close-btn" onclick="closeModal('midsenior')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">Strategic Growth Through Middle Management Excellence</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">We focus on sourcing high-potential middle management talent ready to grow into executive roles. These professionals are crucial for organizational scalability and innovation.</p>
+                
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">What We Offer:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8; margin-bottom: 1rem;">
+                    <li>✓ Targeted sourcing of high-potential mid-level professionals</li>
+                    <li>✓ Growth-oriented candidates with executive trajectory</li>
+                    <li>✓ Skill gap analysis and development potential assessment</li>
+                    <li>✓ 140+ location database for diverse talent pools</li>
+                    <li>✓ Quick turnaround times with high conversion rates</li>
+                </ul>
+
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">The Advantage:</h4>
+                <p style="line-height: 1.8;">Mid to senior level talent often brings stability, experience, and growth potential. These professionals are typically more engaged and have lower attrition rates, making them valuable long-term investments for your organization.</p>
+                
+                <button class="btn btn-primary" style="margin-top: 1.5rem;" onclick="alert('Contact us at business@kreateglobal.com for mid-senior hiring')">Explore Talent Pool</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="volumeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Volume Hiring</h2>
+                <button class="close-btn" onclick="closeModal('volume')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">Rapid Scaling Without Compromising Quality</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our volume hiring expertise enables organizations to build entire business verticals quickly and efficiently while maintaining strict quality standards.</p>
+                
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Our Capabilities:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8; margin-bottom: 1rem;">
+                    <li>✓ Time-bound, large-scale recruitment campaigns</li>
+                    <li>✓ Multiple locations and simultaneous placements</li>
+                    <li>✓ Standardized yet flexible screening processes</li>
+                    <li>✓ Dedicated team for campaign management</li>
+                    <li>✓ Quality assurance at every stage</li>
+                </ul>
+
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Success Metrics:</h4>
+                <p style="line-height: 1.8;"><strong>45% faster time-to-hire</strong> | <strong>35% lower cost-per-hire</strong> | <strong>94% conversion rates</strong></p>
+                <p style="line-height: 1.8; margin-top: 1rem;">Whether you need 10 or 1000 employees, we have the infrastructure, networks, and expertise to deliver quality talent on schedule.</p>
+                
+                <button class="btn btn-primary" style="margin-top: 1.5rem;" onclick="alert('Contact us at business@kreateglobal.com for volume hiring requirements')">Discuss Your Requirements</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Client Modals -->
+    <div id="googleModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Google</h2>
+                <button class="close-btn" onclick="closeModal('google')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Google, the global technology leader, partners with Kreeate Global for specialized recruitment in engineering, product, and operations roles across India.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our expertise in tech talent acquisition has helped Google source exceptional engineers and product specialists who drive innovation and growth.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Engineering talent acquisition</li>
+                    <li>✓ Product management placements</li>
+                    <li>✓ Operations and business roles</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="amazonModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Amazon</h2>
+                <button class="close-btn" onclick="closeModal('amazon')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Amazon's rapid expansion in India required specialized recruitment support across e-commerce, AWS, and logistics verticals.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Kreeate Global has been instrumental in sourcing talent for Amazon's critical growth areas, delivering consistent high-quality placements.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ E-commerce operations hiring</li>
+                    <li>✓ AWS and cloud talent acquisition</li>
+                    <li>✓ Logistics and supply chain recruitment</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="stripeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Stripe</h2>
+                <button class="close-btn" onclick="closeModal('stripe')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Stripe's payment solutions platform required specialized talent in fintech, engineering, and product domains across India.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">We've successfully placed engineers, product managers, and business professionals who contributed to Stripe's rapid India expansion.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ FinTech engineering placement</li>
+                    <li>✓ Product and design talent</li>
+                    <li>✓ Business development recruitment</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="jpmorjanModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">JP Morgan</h2>
+                <button class="close-btn" onclick="closeModal('jpmorgan')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">JP Morgan Chase, a global financial services leader, trusts Kreeate Global for senior executive placements and specialized financial roles.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our understanding of financial services and access to senior talent has enabled successful placements across various business units.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Senior management hiring</li>
+                    <li>✓ Financial services specialists</li>
+                    <li>✓ Technology and operations roles</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="flipkartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Flipkart</h2>
+                <button class="close-btn" onclick="closeModal('flipkart')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">India's e-commerce giant, Flipkart, leverages Kreeate Global's expertise in tech, operations, and customer service recruitment.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our volume hiring expertise has been crucial in supporting Flipkart's large-scale hiring requirements across multiple business verticals.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Volume tech hiring</li>
+                    <li>✓ Customer service recruitment</li>
+                    <li>✓ Operations and supply chain talent</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="swiggyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Swiggy</h2>
+                <button class="close-btn" onclick="closeModal('swiggy')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Swiggy's rapid expansion in food delivery and logistics required specialized recruitment support across operations, tech, and leadership positions.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">We've supported Swiggy's growth by placing talented professionals in operations, data science, and senior management roles.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Operations leadership hiring</li>
+                    <li>✓ Technology and data science talent</li>
+                    <li>✓ Logistics recruitment</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="dhlModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">DHL</h2>
+                <button class="close-btn" onclick="closeModal('dhl')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">DHL, the global logistics leader, partners with Kreeate Global for specialized recruitment in supply chain, operations, and technology roles.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our expertise in logistics and operations talent has supported DHL's Indian operations with quality professional placements.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Supply chain management hiring</li>
+                    <li>✓ Operations and logistics talent</li>
+                    <li>✓ Technology specialist recruitment</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="razorpayModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Razorpay</h2>
+                <button class="close-btn" onclick="closeModal('razorpay')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Razorpay, India's fintech unicorn, relies on Kreeate Global for engineering, product, and business development recruitment.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">We've been instrumental in scaling Razorpay's team with top talent in fintech, engineering, and operations.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ FinTech engineering hiring</li>
+                    <li>✓ Product and design placement</li>
+                    <li>✓ Business development recruitment</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="housingModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Housing.com</h2>
+                <button class="close-btn" onclick="closeModal('housing')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Housing.com, the real estate technology platform, leverages Kreeate Global's expertise in tech and operations recruitment.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">We've supported their growth with quality placements in engineering, product, and business roles across India.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Technology and engineering hiring</li>
+                    <li>✓ Product management placement</li>
+                    <li>✓ Operations and business talent</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="convegeniousModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Convegenious.AI</h2>
+                <button class="close-btn" onclick="closeModal('convegenious')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Convegenious.AI, an innovative AI solutions company, partners with Kreeate Global for specialized AI/ML engineer and data science recruitment.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our deep expertise in emerging technology talent has supported their scaling with top-tier professionals in artificial intelligence and machine learning.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ AI/ML engineer placement</li>
+                    <li>✓ Data science talent acquisition</li>
+                    <li>✓ Research and development hiring</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="quinceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Quince</h2>
+                <button class="close-btn" onclick="closeModal('quince')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Quince, the direct-to-consumer fashion e-commerce platform, relies on Kreeate Global for operations, tech, and merchandising recruitment.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">We've supported their expansion with quality placements in supply chain, technology, and customer operations.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Operations and supply chain hiring</li>
+                    <li>✓ Merchandising and buying talent</li>
+                    <li>✓ Customer service recruitment</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="ethosModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Ethos</h2>
+                <button class="close-btn" onclick="closeModal('ethos')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Ethos, the digital insurance platform, partners with Kreeate Global for technology, product, and operations recruitment.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our fintech expertise has enabled successful placements of engineers, product managers, and insurance domain specialists.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ FinTech and InsurTech engineering</li>
+                    <li>✓ Product and design placement</li>
+                    <li>✓ Insurance domain specialist hiring</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="deshaw Modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">DE Shaw</h2>
+                <button class="close-btn" onclick="closeModal('deshaw')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Partnership Overview</h3>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">D.E. Shaw, the global financial technology and investment firm, trusts Kreeate Global for specialized financial engineering and quantitative talent recruitment.</p>
+                <p style="margin-bottom: 1rem; line-height: 1.8;">Our expertise in financial services and tech talent has supported their India operations with exceptional professional placements.</p>
+                <h4 style="color: var(--text-primary); margin: 1.5rem 0 0.8rem;">Services Provided:</h4>
+                <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                    <li>✓ Quantitative analyst recruitment</li>
+                    <li>✓ Financial engineering hiring</li>
+                    <li>✓ Software engineer placement</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo" onclick="showSection('home')">
+                <span style="color: white;">Kreeate</span><span style="color: #5B4B9D;">Global</span>
+            </div>
+            <p class="footer-text">Strategic recruitment solutions connecting exceptional talent with ambitious organizations.</p>
+            <p class="footer-email">📧 business@kreateglobal.com</p>
+            <div class="footer-links">
+                <a onclick="showSection('services')">Services</a>
+                <a onclick="showSection('clients')">Clients</a>
+                <a onclick="showSection('process')">Process</a>
+                <a onclick="showSection('contact')">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kreeate Global. All rights reserved. | Recruitment Excellence Redefined</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Page Navigation
+        function showSection(sectionId) {
+            // Hide all sections
+            document.querySelectorAll('.page-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Show selected section
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.classList.add('active');
+                window.scrollTo(0, 0);
+                triggerRevealAnimations();
+            }
+        }
+
+        // Modal Functions
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId + 'Modal');
+            if (modal) {
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId + 'Modal');
+            if (modal) {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Reveal Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        function triggerRevealAnimations() {
+            document.querySelectorAll('.reveal').forEach(el => {
+                el.classList.remove('active');
+                observer.observe(el);
+            });
+        }
+
+        // Initial setup
+        document.addEventListener('DOMContentLoaded', function() {
+            triggerRevealAnimations();
+        });
+
+        // Counter animation for stats
+        function animateCounter(element, target, duration = 2000) {
+            let current = 0;
+            const increment = target / (duration / 16);
+            
+            const counter = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + '%';
+                    clearInterval(counter);
+                } else {
+                    element.textContent = Math.floor(current) + '%';
+                }
+            }, 16);
+        }
+
+        // Trigger counter animations when stats are visible
+        const statsObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statValue = entry.target.querySelector('.stat-value');
+                    if (statValue && !statValue.hasAttribute('data-animated')) {
+                        const targetValue = parseInt(statValue.textContent);
+                        animateCounter(statValue, targetValue);
+                        statValue.setAttribute('data-animated', 'true');
+                    }
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.stat-card').forEach(card => {
+            statsObserver.observe(card);
+        });
+    </script>
+</body>
+</html>
